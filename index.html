@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل العناية بالنباتات والأشجار</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌿 دليل العناية بالنباتات والأشجار</h1>
+        <p>ابحث عن النبتة ثم اضغط على صورتها لعرض تفاصيل العناية بها</p>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="اكتب اسم النبتة هنا... (مثال: وردة الكنا، الألوفيرا)">
+        </div>
+
+        <div id="plantsContainer" class="plants-grid">
+            <!-- ستظهر بطاقات الصور هنا تلقائياً -->
+        </div>
+
+        <p id="noResults" class="no-results" style="display: none;">
+            عذراً، لم يتم العثور على نبتة بهذا الاسم.
+        </p>
+    </main>
+
+    <footer class="ali-table-footer">
+        <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+            <img src="logo.png" alt="TECHNOLOGY.ALI Logo" style="max-width: 30px; height: auto; border-radius: 50%; background-color: rgba(0, 0, 0, 0.5); padding: 4px;">
+            <p style="margin: 0;">© <span id="current-year">2026</span> جميع الحقوق محفوظة لـ <strong>TECHNOLOGY.ALI</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
